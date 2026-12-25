@@ -7,7 +7,8 @@ const path = require('path');
 const app = express();
 
 // MongoDB connection
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/faculty_daily_abstract';
+const MONGODB_URI = process.env.MONGODB_URI 
+// || 'mongodb://localhost:27017/faculty_daily_abstract';
 
 mongoose.connect(MONGODB_URI, {
   useNewUrlParser: true,
